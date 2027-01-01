@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。每张参考图都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **68 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [3 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -13,6 +13,34 @@
 > 用 drawio-skill 参考图 130，画关键词检索和向量检索的交集。两路分别召回 60 和 45 篇，重复 15 篇。标出各自独有的数量和去重总数，交付 .drawio 和 PNG。
 
 > 再参考图 147，对齐召回、重排、生成三个阶段的预期和实际结果。正确文档已召回，但重排后被移除。突出第一次偏差，沿用上一张图的配色。
+
+## 复杂架构图
+
+同一套组件可以按职责、任务流或部署边界组织。下方三张图分别展示这三种画法。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+
+### 视频处理平台
+
+从左向右追踪一次上传。转码、封面和字幕各有独立队列与执行资源，三条路径在发布前汇合。底部列出各分支共用的运行规则。
+
+[![视频处理平台的任务队列、并行执行池和发布条件](references/architecture/media.png)](references/architecture/media.png)
+
+[高清 PNG · 2579 × 1142](references/architecture/media.png) · [可编辑源文件](references/architecture/media.drawio)
+
+### 商品搜索系统
+
+左侧按职责分层，右侧展示离线构建过程。从右下角向上读，可以看到原始数据如何经过清洗、构建和校验，最终更新在线索引。
+
+[![商品搜索系统的在线服务层与离线索引构建流程](references/architecture/search.png)](references/architecture/search.png)
+
+[高清 PNG · 1827 × 2214](references/architecture/search.png) · [可编辑源文件](references/architecture/search.drawio)
+
+### AWS 双可用区订单服务
+
+沿实线追踪请求如何从负载均衡器到达两个可用区的 ECS 任务，再经 Aurora 集群端点写入数据库。橙色虚线标出备用实例提升后的写入路径。
+
+[![AWS 双可用区内的订单服务与 Aurora 故障切换路径](references/architecture/zones.png)](references/architecture/zones.png)
+
+[高清 PNG · 1964 × 1868](references/architecture/zones.png) · [可编辑源文件](references/architecture/zones.drawio)
 
 ## 专题图库
 
@@ -132,6 +160,8 @@ drawio-skill/
 ├── evals/
 │   └── evals.json
 ├── references/
+│   ├── architecture.md
+│   ├── architecture/
 │   ├── atlas.png
 │   ├── patterns.md
 │   ├── plates/
