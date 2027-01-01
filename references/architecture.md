@@ -4,6 +4,7 @@
 
 | 图中最重要的问题 | 参考图与可编辑源文件 | 空间安排 |
 |---|---|---|
+| 同一视频的媒体数据和播放控制在哪里汇合？ | [YouTube](architecture/youtube.png) · [源文件](architecture/youtube.drawio) | 两条路径在播放器汇合。用同一视频 ID 关联目录与分片，反馈走外侧，直播和版权匹配单独展开。 |
 | 哪些能力共享同一份数据？ | [分层搜索](architecture/search.png) · [源文件](architecture/search.drawio) | 主体按层排列，列宽随每层分支数改变。只在数据和索引两层旁增加跨层侧栏。 |
 | 哪个资源池消费哪类任务？ | [媒体处理](architecture/media.png) · [源文件](architecture/media.drawio) | 横向放大调度域，队列、执行池和产物逐行对齐。共享的控制与监控放到主路径之外。 |
 | 一个可用区失效会影响什么？ | [跨区部署](architecture/zones.png) · [源文件](architecture/zones.drawio) | 两个可用区同构排布，区域级服务只画一次，区分写入端点和副本。 |

@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **68 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **70 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [3 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [4 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -14,9 +14,25 @@
 
 > 再参考图 147，对齐召回、重排、生成三个阶段的预期和实际结果。正确文档已召回，但重排后被移除。突出第一次偏差，沿用上一张图的配色。
 
+## 技术制图方法
+
+[从技术问题到图纸](references/technical-drawing.md) 介绍视图选择、两版草排、节点排序与连线标注。可用 [双层排序工具](scripts/order_rank.py) 比较不同节点顺序的交叉数。
+
+[订单重复投递示例](references/outbox.png) · [可编辑源文件](references/outbox.drawio)
+
 ## 复杂架构图
 
-同一套组件可以按职责、任务流或部署边界组织。下方三张图分别展示这三种画法。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+下面四张图分别沿视频生命周期、并行任务、业务分层和部署边界展开。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+
+### YouTube
+
+**从上传到播放，视频文件和播放信息分别走哪条路？** 跟随示例视频 V17，沿上方绿色路径看原片如何转成多种清晰度的分片，再从左下方的搜索或首页推荐出发，看播放器如何取得播放地址。两条路径在右侧播放器汇合。
+
+[![YouTube 技术架构示意图，展示视频转码、边缘缓存、推荐、播放与观看反馈，附直播和版权匹配详图](references/architecture/youtube.png)](references/architecture/youtube.png)
+
+[高清 PNG · 3476 × 3396](references/architecture/youtube.png) · [可编辑源文件](references/architecture/youtube.drawio)
+
+这张教学图综合了 [YouTube 转码基础设施](https://blog.youtube/inside-youtube/new-era-video-infrastructure/)、[Google 边缘缓存](https://peering.google.com/static/js/site/modules/pages/infrastructure.html)、[推荐系统论文](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)、[直播接入](https://developers.google.com/youtube/data/live/guides/ingestion-protocol-comparison)与 [Content ID](https://support.google.com/youtube/answer/2797370) 的公开资料。图中服务边界、字段和连接关系为示意，未经 YouTube 官方确认。
 
 ### 视频处理平台
 
@@ -158,10 +174,14 @@ drawio-skill/
 ├── SKILL.md
 ├── README.md
 ├── evals/
-│   └── evals.json
+│   ├── evals.json
+│   └── test_order_rank.py
 ├── references/
 │   ├── architecture.md
 │   ├── architecture/
+│   ├── technical-drawing.md
+│   ├── outbox.drawio
+│   ├── outbox.png
 │   ├── atlas.png
 │   ├── patterns.md
 │   ├── plates/
@@ -180,7 +200,8 @@ drawio-skill/
 └── scripts/
     ├── convert-drawio-to-png.sh
     ├── drawio_tools.py
-    └── find_aws_icon.py
+    ├── find_aws_icon.py
+    └── order_rank.py
 ```
 
 </details>

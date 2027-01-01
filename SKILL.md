@@ -50,7 +50,11 @@ description: Create, edit, normalize, review, and export draw.io / diagrams.net 
 - 节点是否会遮挡
 - 样式是否过于模板化
 
-## 新建或重绘时先看图
+## 新建或重绘先确定表达任务
+
+技术图先读 [技术制图方法](references/technical-drawing.md)。确认受众、主问题、视图、核心对象和边的语义，再找参考。对复杂关系先比较两种无配色草排，保持事实相同。先调整节点顺序，再定端口与折线。相邻两层可用 `scripts/order_rank.py` 比较交叉数。按数据和责任分配面积，禁止靠补节点凑对称。仅在用户需要对照方案时才交付草稿。
+
+## 按问题选参考并验收
 
 1. 写下一句读者应能从图上验证的结论。先判断要表现的是空间、因果、时间还是数量。用户给了参考图时优先打开它，保留指定视觉语言。局部修补、转换、纯导出不套新风格。
 2. 多层架构、部署拓扑、跨域数据流和多资源池调度先读 [复杂架构图指南](references/architecture.md)，打开匹配的源文件与预览。按内容和载体分别确定宽高，保留可移动的组件分组，按业务角色选图标。其他技术图解先查 [51 套专题图](references/patterns.md)。按需查看一张分组总览，打开最匹配的原尺寸 PNG 和同名 .drawio 文件（例如 98 对应 references/plates/098.png 与 098.drawio）。未匹配时再看 [基础选图表](references/gallery.md) 和 [基础总览](references/atlas.png)。需要第二张时只借一种补充表达。查看对应 XML 的坐标、锚点、字号，禁止把 PNG 当作最终画布。无法看图时读源文件并说明限制。
@@ -177,7 +181,7 @@ DRAWIO_PLATFORM=windows DRAWIO_BIN="/c/Program Files/draw.io/draw.io.exe" bash s
 
 不要默认每次都画成“浅色圆角矩形 + 细灰线 + 蓝色标题”的同一张 AI 图。
 
-除非用户已有设计语言，否则你应当先在脑中选择一种视觉系统，再开始画：
+结构和路由确定后再检查视觉编码。保留用户指定的设计语言。可按需要选用以下风格，也可只用黑白线稿。
 
 - Blueprint
 - Operations Board
@@ -233,14 +237,14 @@ python scripts/drawio_tools.py lint path/to/file.drawio
 ### 场景 B：新建 `.drawio`
 
 1. 按上方参考图流程确定构图。UML、BPMN、云架构等另查 [官方样例](references/official-examples.md) 核对符号。
-2. 从 [visual-systems.md](references/visual-systems.md) 选择一个视觉系统，避免默认同质化风格。
+2. 列出要展开的对象与关系，核对条件、方向和边界。
 3. 参考 [layout-guidelines.md](references/layout-guidelines.md) 决定布局。
 4. 参考 [connector-routing.md](references/connector-routing.md) 先规划通道，再画连线。
-5. 参考 [presentation-polish.md](references/presentation-polish.md) 应用字体、背景、标签和容器打磨规则。
+5. 按 [视觉编码](references/visual-systems.md) 确定颜色和线型。参考 [presentation-polish.md](references/presentation-polish.md) 应用字体、背景、标签和容器打磨规则。
 6. 如果是 AWS 图，查 [aws-icons.md](references/aws-icons.md) 或用脚本搜索图标。
 7. 直接输出可编辑的内联 XML 版本。
 8. 运行 `lint`。
-9. 按平台导出预览并执行参考图复核。无渲染环境时明确说明未做视觉验证。
+9. 按平台导出预览并执行参考图复核。遮住总结、忽略颜色，沿图复述一个真实样本，发现歧义就回到结构层修改。无渲染环境时明确说明未做视觉验证。
 
 ### 场景 C：审查或解释图表
 
