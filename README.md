@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **70 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **71 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [4 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [5 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -22,7 +22,7 @@
 
 ## 复杂架构图
 
-下面四张图分别沿视频生命周期、并行任务、业务分层和部署边界展开。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+下面五张图展示视频生命周期、履约协作、并行任务、业务分层和部署边界。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
 
 ### YouTube
 
@@ -33,6 +33,14 @@
 [高清 PNG · 3476 × 3396](references/architecture/youtube.png) · [可编辑源文件](references/architecture/youtube.drawio)
 
 这张教学图综合了 [YouTube 转码基础设施](https://blog.youtube/inside-youtube/new-era-video-infrastructure/)、[Google 边缘缓存](https://peering.google.com/static/js/site/modules/pages/infrastructure.html)、[推荐系统论文](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)、[直播接入](https://developers.google.com/youtube/data/live/guides/ingestion-protocol-comparison)与 [Content ID](https://support.google.com/youtube/answer/2797370) 的公开资料。图中服务边界、字段和连接关系为示意，未经 YouTube 官方确认。
+
+### 外卖履约与派单
+
+共用刻度比较备餐和骑手到店时间，单独展开派单候选表。图标标记角色和交接事件。时间与筛选规则为教学假设。
+
+[![外卖订单的备餐、派单与取餐交接](references/architecture/dispatch.png)](references/architecture/dispatch.png)
+
+[高清 PNG](references/architecture/dispatch.png) · [可编辑源文件](references/architecture/dispatch.drawio)
 
 ### 视频处理平台
 
