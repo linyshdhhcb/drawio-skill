@@ -1,0 +1,49 @@
+<mxfile>
+  <diagram name="当前对话如何使用长期记忆？" id="fig142">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="当前对话如何使用长期记忆？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="24" width="920" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="示例   /   读取相关记录补充上下文。只有通过保存条件的内容才进入持久存储。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="74" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="用户输入" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#B84223;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="46" y="280" width="164" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="当前上下文" style="fontFamily=Microsoft YaHei;fontSize=23;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="328" y="226" width="298" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="长期记录" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#00695C;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;shape=cylinder3;size=22;">
+          <mxGeometry x="772" y="216" width="176" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" source="4" target="5" style="strokeColor=#B84223;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" source="6" target="5" style="strokeColor=#00695C;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.28;entryX=1;entryY=0.28;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" source="5" target="6" style="strokeColor=#B84223;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.72;entryX=0;entryY=0.72;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="检索结果" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#00695C;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="628" y="202" width="142" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="按条件写入" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#B84223;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="628" y="370" width="142" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" style="strokeColor=#756455;strokeWidth=2;dashed=0;endArrow=block;exitX=0.4966442953020134;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="5" target="13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="388" as="sourcePoint" />
+            <mxPoint x="476" y="468" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="本轮回答" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="324" y="468" width="304" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

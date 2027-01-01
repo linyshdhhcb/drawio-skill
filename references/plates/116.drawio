@@ -1,0 +1,58 @@
+<mxfile>
+  <diagram name="一段数据怎样装进以太网帧？" id="fig116">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#22182F" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="一段数据怎样装进以太网帧？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="23" width="904" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="示例   /   TCP 与 IPv4 均无选项，不含前导码、帧间隙和 VLAN 标签。宽度为示意。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#EABDFF;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="76" width="910" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" edge="1" style="strokeColor=#403054;strokeWidth=2;dashed=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="118" as="sourcePoint" />
+            <mxPoint x="958" y="118" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#FFF5E9;fillColor=#403054;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="52" y="140" width="892" height="372" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="以太网帧   154 B" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="70" y="150" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="头 14 B" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="206" width="102" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#FFF5E9;fillColor=#5F396D;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="170" y="208" width="742" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="IPv4 数据报   136 B" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="188" y="218" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="头 20 B" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="184" y="274" width="102" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#FFF5E9;fillColor=#643C42;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="288" y="276" width="592" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="TCP 段   116 B" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="306" y="286" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="头 20 B" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="302" y="342" width="102" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#FFF5E9;fillColor=#EABDFF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="406" y="344" width="442" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="应用数据   96 B" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#22182F;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="424" y="354" width="360" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="帧尾 FCS   4 B" style="fontFamily=Microsoft YaHei;fontSize=15;fontStyle=1;fontColor=#FFF5E9;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="684" y="474" width="250" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

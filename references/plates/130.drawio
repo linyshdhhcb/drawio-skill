@@ -1,0 +1,43 @@
+<mxfile>
+  <diagram name="两条检索路径有多少重合？" id="fig130">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="两条检索路径有多少重合？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="24" width="920" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="候选文档按 ID 去重。左集合有 40 篇，右集合有 30 篇，共同命中 12 篇。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="74" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#B84223;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;opacity=23;strokeColor=#B84223;strokeWidth=4;">
+          <mxGeometry x="242" y="144" width="330" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;opacity=23;strokeColor=#00695C;strokeWidth=4;">
+          <mxGeometry x="440" y="144" width="330" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="仅关键词" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#B84223;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="274" y="242" width="116" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="28" style="fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#B84223;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="274" y="288" width="116" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="共同" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="448" y="242" width="116" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="12" style="fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="448" y="288" width="116" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="仅向量" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#00695C;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="620" y="242" width="116" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="18" style="fontFamily=Microsoft YaHei;fontSize=40;fontStyle=1;fontColor=#00695C;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="620" y="288" width="116" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="并集    28 + 12 + 18 = 58 篇" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="144" y="480" width="720" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

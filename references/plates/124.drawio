@@ -1,0 +1,49 @@
+<mxfile>
+  <diagram name="总采样量相同，热点移到了哪里？" id="fig124">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="总采样量相同，热点移到了哪里？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="24" width="920" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="差异火焰图   /   宽度是本轮样本数，标注为相对上一轮的样本增减。自下向上读调用栈。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="74" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="main   1,000" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="46" y="424" width="898.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="parse   +120" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="46" y="346" width="538.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="render   −120" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#CDE9D9;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="586.0" y="346" width="358.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="scan   +160" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="46" y="268" width="358.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="build   −40" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#CDE9D9;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="406.0" y="268" width="178.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="layout   −90" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#CDE9D9;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="586.0" y="268" width="223.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="paint   −30" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#CDE9D9;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="811.0" y="268" width="133.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="decode   +160" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="46" y="190" width="268.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="copy" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="316.0" y="190" width="88.0" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="橙色增加    /    绿色减少    /    米色不变" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="540" y="202" width="386" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="同一层可比较宽度，不跨层累加。横轴不代表时间。" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="46" y="510" width="900" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

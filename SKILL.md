@@ -1,17 +1,6 @@
 ---
 name: drawio-skill
-description: Create, edit, normalize, review, and export draw.io / diagrams.net `.drawio` files. Use this whenever the user mentions draw.io, diagrams.net, `.drawio`, 架构图, 流程图, UML, BPMN, 时序图, AWS 架构图, PNG 导出, XML 坐标微调, 多页 drawio, or 压缩 drawio 文件, even if the user does not explicitly ask for a "skill."
-compatibility:
-  tools:
-    - exec_command
-    - apply_patch
-  dependencies:
-    required:
-      - python3
-    optional:
-      - macOS: draw.io.app or diagrams.net.app
-      - Windows: draw.io.exe, ideally from Git Bash / MSYS2
-      - Linux: drawio CLI in PATH or common install path
+description: Create, edit, normalize, review, and export draw.io / diagrams.net `.drawio` files. Use this whenever the user mentions draw.io, diagrams.net, `.drawio`, 技术博客配图, 算法图解, 技术原理可视化, 一致性哈希图, 注意力矩阵, 原理示意图, 架构图, 流程图, UML, BPMN, 时序图, AWS 架构图, PNG 导出, XML 坐标微调, 多页 drawio, or 压缩 drawio 文件, even if the user does not explicitly ask for a "skill."
 ---
 
 # drawio-skill
@@ -33,11 +22,13 @@ compatibility:
 3. 审查或解释图表结构
 4. 把 `.drawio` 导出为 PNG，或为后续手工编辑做归一化处理
 
+文件检查工具依赖 Python 3。导出可选用 macOS draw.io.app、Windows draw.io.exe 或 Linux drawio CLI。
+
 ## 先做什么
 
 先判断用户要的是哪一类任务：
 
-- 新建图：先选图种，再决定是否参考官方样例
+- 新建图：先明确读者要看懂的关系，再执行下方选图流程
 - 修改已有图：先检查文件编码模式，再决定是否归一化
 - 审查/解释：先输出结构摘要，不要急着改
 - 导出/排查问题：先确认运行平台，再确认是否需要 `drawio` CLI
@@ -58,6 +49,14 @@ compatibility:
 - 连线是否会交叉
 - 节点是否会遮挡
 - 样式是否过于模板化
+
+## 新建或重绘时先看图
+
+1. 写下一句读者应能从图上验证的结论。先判断要表现的是空间、因果、时间还是数量。用户给了参考图时优先打开它，保留指定视觉语言。局部修补、转换、纯导出不套新风格。
+2. 技术图解先查 [51 套专题图](references/patterns.md)。按需查看一张分组总览，打开最匹配的原尺寸 PNG 和同名 .drawio 文件（例如 98 对应 references/plates/098.png 与 098.drawio）。未匹配时再看 [基础选图表](references/gallery.md) 和 [基础总览](references/atlas.png)。需要第二张时只借一种补充表达。查看对应 XML 的坐标、锚点、字号，禁止把 PNG 当作最终画布。无法看图时读源文件并说明限制。
+3. 在工作记录中写下参考编号、借用的空间关系、为当前内容调整的地方。例如“04，保持队列槽位固定，用行表示操作，改成五个槽位”。不复制示例数据、编号条或统一页脚。连图固定对象名称与语义色，按关系切换构图。例如同一篇 RAG 分析先用 130 展示候选交集，再用 147 对齐错例，最后用 148 统计错误来源。标准制图符号和真实数据优先。
+4. 先定版面再填内容。列出保持不动的对象、发生变化的量和读者第一眼应看到的差异。用最长标签试排，再复制重复单元。参考图只有色彩相似时另选构图。找不到合适样图时按真实关系自建布局，不强行套用。
+5. 导出后并排看参考图和结果。在文章栏宽或 50% 缩放下检查第一眼能否找到主关系，原尺寸逐条跟踪路径、核对数字、文字截断与箭头落点。发现问题就改源文件并重新导出。lint 通过不能替代看图。
 
 ## 不可跳过的规则
 
@@ -192,7 +191,7 @@ DRAWIO_PLATFORM=windows DRAWIO_BIN="/c/Program Files/draw.io/draw.io.exe" bash s
 
 这个 skill 已经吸收旧 `draw-io` skill 里更强的成品感规则。生成图时，默认还要考虑：
 
-- 透明背景
+- 文档嵌图优先透明背景。深色或带底色的参考图需先确认宿主背景与文字对比度，必要时保留底色
 - 更可读的字号
 - 显式字体
 - 容器内边距
@@ -233,7 +232,7 @@ python scripts/drawio_tools.py lint path/to/file.drawio
 
 ### 场景 B：新建 `.drawio`
 
-1. 先从 [official-examples.md](references/official-examples.md) 选择最接近的图种。
+1. 按上方参考图流程确定构图。UML、BPMN、云架构等另查 [官方样例](references/official-examples.md) 核对符号。
 2. 从 [visual-systems.md](references/visual-systems.md) 选择一个视觉系统，避免默认同质化风格。
 3. 参考 [layout-guidelines.md](references/layout-guidelines.md) 决定布局。
 4. 参考 [connector-routing.md](references/connector-routing.md) 先规划通道，再画连线。
@@ -241,7 +240,7 @@ python scripts/drawio_tools.py lint path/to/file.drawio
 6. 如果是 AWS 图，查 [aws-icons.md](references/aws-icons.md) 或用脚本搜索图标。
 7. 直接输出可编辑的内联 XML 版本。
 8. 运行 `lint`。
-9. 如用户需要预览或你需要做可视化自检，先判断平台，再导出 PNG。
+9. 按平台导出预览并执行参考图复核。无渲染环境时明确说明未做视觉验证。
 
 ### 场景 C：审查或解释图表
 

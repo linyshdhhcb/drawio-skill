@@ -1,0 +1,67 @@
+<mxfile>
+  <diagram name="闸机只有两种状态" id="fig117">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#B84223;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="38" y="30" width="8" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="闸机只有两种状态" style="fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="24" width="858" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="有限状态机   /   箭头上写输入，表格列出每个输入发生后的状态。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="75" width="880" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="锁定" style="fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="133.0" y="235.0" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="解锁" style="fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#FCF7ED;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="461.0" y="235.0" width="146" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" source="5" target="6" style="strokeColor=#00695C;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.3;entryX=0;entryY=0.3;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" source="6" target="5" style="strokeColor=#B84223;strokeWidth=2;endArrow=block;dashed=0;exitX=0;exitY=0.7;entryX=1;entryY=0.7;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="投币" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#00695C;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="290" y="218" width="160" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="推杆" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#B84223;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="290" y="370" width="160" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="当前" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="668" y="190" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="投币" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="764" y="190" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="推杆" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="860" y="190" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="锁定" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="668" y="258" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="解锁" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="764" y="258" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="锁定" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="860" y="258" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="解锁" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="668" y="326" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="解锁" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="764" y="326" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" value="锁定" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="860" y="326" width="93" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" vertex="1" value="同态输入保持原状态" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="662" y="414" width="310" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

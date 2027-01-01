@@ -1,0 +1,37 @@
+<mxfile>
+  <diagram name="每 100 GB 空间都存了什么？" id="fig125">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#F2F8F4" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="每 100 GB 空间都存了什么？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="23" width="904" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="矩形树图   /   面积按容量分配。左侧为媒体，右侧为结构化数据和运行记录。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#006E5B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="76" width="910" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" edge="1" style="strokeColor=#DDECE4;strokeWidth=2;dashed=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="118" as="sourcePoint" />
+            <mxPoint x="958" y="118" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="视频   36 GB" style="fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#F2F8F4;fillColor=#153A34;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;strokeColor=#F2F8F4;strokeWidth=3;">
+          <mxGeometry x="46" y="148.0" width="540" height="216.0" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="图片   24 GB" style="fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;strokeColor=#F2F8F4;strokeWidth=3;">
+          <mxGeometry x="46" y="364.0" width="540" height="144.0" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="业务数据   20 GB" style="fontFamily=Microsoft YaHei;fontSize=24;fontStyle=1;fontColor=#F2F8F4;fillColor=#9F4821;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;strokeColor=#F2F8F4;strokeWidth=3;">
+          <mxGeometry x="586" y="148.0" width="360" height="180.0" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="索引   12.5 GB" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#153A34;fillColor=#BBE8D7;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;strokeColor=#F2F8F4;strokeWidth=3;">
+          <mxGeometry x="586" y="328.0" width="225" height="180.0" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="日志&#10;7.5 GB" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#153A34;fillColor=#FFE0C3;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;strokeColor=#F2F8F4;strokeWidth=3;">
+          <mxGeometry x="811" y="328.0" width="135" height="180.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

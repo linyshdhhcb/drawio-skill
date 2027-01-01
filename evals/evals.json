@@ -42,6 +42,60 @@
       "prompt": "Create or revise a draw.io diagram so it keeps the polished look of a presentation-quality diagram: transparent background, explicit defaultFontFamily, readable text sizing, generous container padding, and edge labels that are offset away from the connector. At the same time, fix any connector crossings or edges cutting through node bodies.",
       "expected_output": "The result should combine the old draw-io skill's stronger visual polish with the stricter connector-quality rules of drawio-skill, and lint should report no connector errors plus no polish warnings if those rules were applied.",
       "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "用 draw.io 解释访问 B 再插入 D 时容量为 3 的 LRU 如何变化，初始顺序 ABC，左侧最近使用。",
+      "expected_output": "参考 04，固定槽位，依次为 ABC、BAC、DBA，标出淘汰 C。 检查可编辑 XML、参考选择记录及渲染复核结果。",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "画一张技术博客配图，比较串行请求 4 次和一次批量请求。每次往返 5 ms，每项处理 1 ms。",
+      "expected_output": "参考 08，同轴画出 24 ms 和 9 ms，区分处理和往返。 检查可编辑 XML、参考选择记录及渲染复核结果。",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "画两个事务都读到版本 3，先后条件更新的时序图。",
+      "expected_output": "参考 03，区分两次写入结果，成功后为版本 4。 检查可编辑 XML、参考选择记录及渲染复核结果。",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "用 Python 画 x = [1]，y = x，y.append(2) 后的内存关系。",
+      "expected_output": "参考 09。两个变量指向同一个 [1, 2]。",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "哈希环节点 0、8、12，顺时针加入 6，哪些键迁移？",
+      "expected_output": "参考 10。仅 (0,6] 从节点 8 转给 6。",
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "比较长度 6 的因果注意力和含自身宽度 3 的滑动窗口。",
+      "expected_output": "参考 11。两矩阵可见格分别为 21、15。",
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "画出分叉后 merge 与 rebase 的差别。",
+      "expected_output": "参考 12。合并有两个父提交，重放后提交标识改变。",
+      "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "画一个最多重试两次的任务状态机。",
+      "expected_output": "参考 13。含首次最多执行三次，成功立即结束。",
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "流式报警和离线回放共用规则库，结果互不写入。",
+      "expected_output": "参考 14。共用规则，两路输出之间没有写入边。",
+      "files": []
     }
   ]
 }

@@ -1,0 +1,82 @@
+<mxfile>
+  <diagram name="从购票系统放大到库存组件" id="fig101">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FFFFFF" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="从购票系统放大到库存组件" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#172C47;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="23" width="904" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="C4 层级示意   /   每次只展开蓝色对象，保留与相邻系统的接口。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#185ABE;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="76" width="910" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" edge="1" style="strokeColor=#EAF0F7;strokeWidth=2;dashed=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="118" as="sourcePoint" />
+            <mxPoint x="958" y="118" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#172C47;fillColor=#EAF0F7;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="146" width="276" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="01   系统上下文" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#172C47;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="146" width="276" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="购票人" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="66" y="210" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="购票系统" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="66" y="295" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="支付平台" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="66" y="380" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" style="strokeColor=#AB3B2A;strokeWidth=3;dashed=0;endArrow=block;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="293" y="324" as="sourcePoint" />
+            <mxPoint x="361" y="324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#172C47;fillColor=#EAF0F7;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="360" y="146" width="276" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="02   购票系统内的容器" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#172C47;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="360" y="146" width="276" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="Web 前端" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="386" y="210" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="订单 API" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="386" y="295" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="订单数据库" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="386" y="380" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" style="strokeColor=#AB3B2A;strokeWidth=3;dashed=0;endArrow=block;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="613" y="324" as="sourcePoint" />
+            <mxPoint x="681" y="324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#172C47;fillColor=#EAF0F7;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="680" y="146" width="276" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="03   订单 API 内的组件" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#172C47;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="680" y="146" width="276" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" value="订单控制器" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="706" y="210" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" vertex="1" value="库存预留" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="706" y="295" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" vertex="1" value="支付适配器" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="706" y="380" width="224" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" vertex="1" value="外部接口    ·    支付适配器调用支付平台，库存预留负责锁定可售数量。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#546A82;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="40" y="498" width="920" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

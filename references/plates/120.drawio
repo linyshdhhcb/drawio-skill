@@ -1,0 +1,61 @@
+<mxfile>
+  <diagram name="一个文件变更，需要重建哪些目标？" id="fig120">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#F2F8F4" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="38" y="30" width="8" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="一个文件变更，需要重建哪些目标？" style="fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="24" width="858" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="箭头从依赖指向使用者。橙色标出变更源及受影响的下游，灰色分支可复用。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#4A685D;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="75" width="880" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="主题变量" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#F2F8F4;fillColor=#9F4821;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="46" y="174" width="168" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="数据接口" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#153A34;fillColor=#DDECE4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="46" y="396" width="168" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="按钮组件" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#9F4821;fillColor=#FFE0C3;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="304" y="174" width="164" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="请求模块" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#153A34;fillColor=#DDECE4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="304" y="396" width="164" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="设置页" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#9F4821;fillColor=#FFE0C3;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="562" y="174" width="164" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="报表服务" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#153A34;fillColor=#DDECE4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="562" y="396" width="164" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="前端包" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#F2F8F4;fillColor=#9F4821;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="798" y="174" width="154" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" source="5" target="7" style="strokeColor=#9F4821;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" edge="1" source="7" target="9" style="strokeColor=#9F4821;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" source="9" target="11" style="strokeColor=#9F4821;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" edge="1" source="6" target="8" style="strokeColor=#4A685D;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" source="8" target="9" style="strokeColor=#4A685D;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" edge="1" source="8" target="10" style="strokeColor=#4A685D;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="请求模块虽然也被设置页引用，但它不依赖主题变量，因此无需重建。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#4A685D;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="42" y="492" width="896" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

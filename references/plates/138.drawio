@@ -1,0 +1,58 @@
+<mxfile>
+  <diagram name="一条评审意见如何到达作者？" id="fig138">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FFFFFF" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#172C47;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="38" y="30" width="8" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="一条评审意见如何到达作者？" style="fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#172C47;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="24" width="858" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="代码评审示例   /   两路检查独立运行，合并同一位置的重复建议，再由人决定是否发布。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#546A82;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="75" width="880" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="代码差异" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="42" y="278" width="146" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="规则检查" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="286" y="158" width="178" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="模型分析" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#AB3B2A;fillColor=#FFDAD3;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="286" y="398" width="178" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="按位置去重" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#185ABE;fillColor=#CDE2FF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="558" y="278" width="152" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="人工确认" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;fillColor=#185ABE;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;rounded=1;arcSize=16;">
+          <mxGeometry x="808" y="278" width="148" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" source="5" target="6" style="strokeColor=#185ABE;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" edge="1" source="5" target="7" style="strokeColor=#AB3B2A;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" source="6" target="8" style="strokeColor=#185ABE;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" edge="1" source="7" target="8" style="strokeColor=#AB3B2A;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" source="8" target="9" style="strokeColor=#185ABE;strokeWidth=2;endArrow=block;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="确定性规则" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=0;fontColor=#546A82;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="300" y="222" width="148" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="结合上下文解释问题" style="fontFamily=Microsoft YaHei;fontSize=16;fontStyle=0;fontColor=#546A82;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="288" y="458" width="244" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="发布或驳回" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#185ABE;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="798" y="346" width="174" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

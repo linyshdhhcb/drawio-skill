@@ -1,0 +1,94 @@
+<mxfile>
+  <diagram name="剖开一页存储空间" id="fig114">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#F2F8F4" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="38" y="30" width="8" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="剖开一页存储空间" style="fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="24" width="858" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="槽式页示意   /   槽目录与记录区从两端向中间增长。高度不表示字节比例。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#4A685D;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="75" width="880" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="页头" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#F2F8F4;fillColor=#153A34;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="88" y="144" width="388" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" edge="1" style="strokeColor=#4A685D;strokeWidth=1;dashed=0;endArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;" source="5" target="7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="171.0" as="sourcePoint" />
+            <mxPoint x="580" y="171.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="576.0" y="167.0" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="元数据与空闲区边界" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="610" y="154.0" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="槽 0     /     槽 1" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="88" y="200" width="388" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" style="strokeColor=#4A685D;strokeWidth=1;dashed=0;endArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;" source="9" target="11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="236.0" as="sourcePoint" />
+            <mxPoint x="580" y="236.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="576.0" y="232.0" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="槽目录向下扩展 ↓" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="610" y="219.0" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="空闲空间" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#153A34;fillColor=#DDECE4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="88" y="274" width="388" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" style="strokeColor=#4A685D;strokeWidth=1;dashed=0;endArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;" source="13" target="15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="330.0" as="sourcePoint" />
+            <mxPoint x="580" y="330.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="576.0" y="326.0" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="新记录可用的连续空间" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="610" y="313.0" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="记录 B" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#F2F8F4;fillColor=#9F4821;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="88" y="388" width="388" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" edge="1" style="strokeColor=#4A685D;strokeWidth=1;dashed=0;endArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;" source="17" target="19">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="418.0" as="sourcePoint" />
+            <mxPoint x="580" y="418.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="576.0" y="414.0" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" vertex="1" value="记录区向上扩展 ↑" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="610" y="401.0" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" vertex="1" value="记录 A" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#F2F8F4;fillColor=#9F4821;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="88" y="450" width="388" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" style="strokeColor=#4A685D;strokeWidth=1;dashed=0;endArrow=none;exitX=1.0;exitY=0.5;exitPerimeter=0;" source="21" target="23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="480.0" as="sourcePoint" />
+            <mxPoint x="580" y="480.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#F2F8F4;fillColor=#006E5B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;ellipse;">
+          <mxGeometry x="576.0" y="476.0" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" vertex="1" value="页尾存放较早写入的记录" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#153A34;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="610" y="463.0" width="340" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

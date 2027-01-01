@@ -1,0 +1,61 @@
+<mxfile>
+  <diagram name="缓存仍是主要用途" id="fig133">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="缓存仍是主要用途" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="24" width="920" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="模拟调查   /   100 个服务各选一个 Redis 主用途，按服务数从高到低排列。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="74" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="热点缓存" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="52" y="157" width="166" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#B84223;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="230" y="150" width="624" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="48%" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="874" y="156" width="92" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="会话存储" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="52" y="228" width="166" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="230" y="221" width="312" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="24%" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="562" y="227" width="92" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="限流计数" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="52" y="299" width="166" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="230" y="292" width="208" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="16%" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="458" y="298" width="92" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="排行榜" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="52" y="370" width="166" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="230" y="363" width="104" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="8%" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="354" y="369" width="92" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="其他" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="52" y="441" width="166" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#00695C;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="230" y="434" width="52" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" vertex="1" value="4%" style="fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="302" y="440" width="92" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

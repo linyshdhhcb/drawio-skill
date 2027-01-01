@@ -1,0 +1,52 @@
+<mxfile>
+  <diagram name="地址 0x2345 落在哪里？" id="fig112">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#101C30" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="地址 0x2345 落在哪里？" style="fontFamily=Microsoft YaHei;fontSize=32;fontStyle=1;fontColor=#F2F6FF;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="24" width="920" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="每页 4 KiB   /   页号 2 映射到页框 7，低 12 位偏移保持不变。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#B2C3DF;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="40" y="74" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="虚拟地址" style="fontFamily=Microsoft YaHei;fontSize=22;fontStyle=1;fontColor=#F2F6FF;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="48" y="176" width="160" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="0x2" style="fontFamily=Microsoft YaHei;fontSize=29;fontStyle=1;fontColor=#101C30;fillColor=#64E6D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="212" y="154" width="184" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="0x345" style="fontFamily=Microsoft YaHei;fontSize=29;fontStyle=1;fontColor=#F2F6FF;fillColor=#233751;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="400" y="154" width="532" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="物理地址" style="fontFamily=Microsoft YaHei;fontSize=22;fontStyle=1;fontColor=#F2F6FF;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="48" y="446" width="160" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="0x7" style="fontFamily=Microsoft YaHei;fontSize=29;fontStyle=1;fontColor=#101C30;fillColor=#64E6D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="212" y="424" width="184" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="0x345" style="fontFamily=Microsoft YaHei;fontSize=29;fontStyle=1;fontColor=#F2F6FF;fillColor=#233751;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="400" y="424" width="532" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" style="strokeColor=#64E6D4;strokeWidth=3;dashed=0;endArrow=block;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="5" target="8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="304" y="238" as="sourcePoint" />
+            <mxPoint x="304" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="11" parent="1" edge="1" style="strokeColor=#FFBF68;strokeWidth=3;dashed=0;endArrow=block;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="6" target="9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="666" y="238" as="sourcePoint" />
+            <mxPoint x="666" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="页表   2 → 7" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#64E6D4;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="330" y="314" width="262" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="页内偏移不变" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#FFBF68;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="690" y="314" width="244" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

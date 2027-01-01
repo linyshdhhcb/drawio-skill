@@ -1,0 +1,58 @@
+<mxfile>
+  <diagram name="答案出错，先看证据在哪一步消失" id="fig147">
+    <mxGraphModel pageWidth="1000" pageHeight="560" background="#FCF7ED" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#302D2B;fillColor=#B84223;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="38" y="30" width="8" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="答案出错，先看证据在哪一步消失" style="fontFamily=Microsoft YaHei;fontSize=31;fontStyle=1;fontColor=#302D2B;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="24" width="858" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="RAG 错例   /   问题是“退货期限有几天？” 规则文档 D7 写明 14 天。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#756455;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="66" y="75" width="880" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="阶段" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="50" y="148" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="预期" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="350" y="148" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="实际" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#302D2B;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="650" y="148" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="召回前三篇" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="50" y="220" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="包含 D7" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#00695C;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="350" y="220" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="D7、D3、D8" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="650" y="220" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" vertex="1" value="重排保留一篇" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="50" y="292" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="D7 退货条款" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#00695C;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="350" y="292" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="D3 到货说明" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#FCF7ED;fillColor=#B84223;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="650" y="292" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="生成回答" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#302D2B;fillColor=#F1E7D4;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="50" y="364" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="14 天" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#00695C;fillColor=#FFD5AF;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="350" y="364" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="3 天" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;fontColor=#B84223;fillColor=#CDE9D9;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;">
+          <mxGeometry x="650" y="364" width="297" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="首个偏差发生在重排。先检查 D7 的排序分数，再评估生成阶段。" style="fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;fontColor=#B84223;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;html=0;whiteSpace=wrap;align=left;">
+          <mxGeometry x="50" y="460" width="906" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

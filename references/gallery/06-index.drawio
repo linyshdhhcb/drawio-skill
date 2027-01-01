@@ -1,0 +1,55 @@
+<mxfile>
+  <diagram name="范围查询从哪一页开始扫描？" id="06-index">
+    <mxGraphModel pageWidth="800" pageHeight="440" grid="0" defaultFontFamily="Microsoft YaHei">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="06" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#FFFFFF;strokeColor=none;fillColor=#18324B;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="24" y="16" width="48" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="范围查询从哪一页开始扫描？" style="fontFamily=Microsoft YaHei;fontSize=25;fontStyle=1;fontColor=#18324B;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;align=left;">
+          <mxGeometry x="88" y="12" width="685" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="查找 12 到 24。先定位包含 12 的叶页，再沿叶链读取 21 和 24。" style="fontFamily=Microsoft YaHei;fontSize=17;fontStyle=0;fontColor=#516B80;strokeColor=none;fillColor=#F2F5F7;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="24" y="384" width="752" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="10   |   20" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=white;strokeColor=none;fillColor=#18324B;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="308" y="84" width="184" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="2 | 5 | 8" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#18324B;strokeColor=none;fillColor=#F2F5F7;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="40" y="242" width="206" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" source="5" target="6" edge="1" style="endArrow=block;strokeWidth=2;strokeColor=#BCCDD7;exitX=0.0;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="跳过" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#516B80;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="40" y="314" width="206" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="12 | 15 | 18" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#18324B;strokeColor=none;fillColor=#C8F1E6;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="294" y="242" width="206" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" source="5" target="9" edge="1" style="endArrow=block;strokeWidth=2;strokeColor=#007C75;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" source="6" target="9" edge="1" style="endArrow=block;strokeWidth=2;strokeColor=#BCCDD7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" vertex="1" value="从 12 开始" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#007C75;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="294" y="314" width="206" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="21 | 24 | 29" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;fontColor=#18324B;strokeColor=none;fillColor=#E5EFF9;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="548" y="242" width="206" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" source="5" target="13" edge="1" style="endArrow=block;strokeWidth=2;strokeColor=#BCCDD7;exitX=1.0;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" source="9" target="13" edge="1" style="endArrow=block;strokeWidth=2;strokeColor=#007C75;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="在 29 前停止" style="fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;fontColor=#007C75;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=0;">
+          <mxGeometry x="548" y="314" width="206" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,14 +1,129 @@
-# drawio-skill
+# Draw.io Skill
 
-一个面向 draw.io / diagrams.net 的完整技能包，覆盖：
+用自然语言创建、修改和检查 draw.io 技术插图。每张参考图都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-- `.drawio` 新建与编辑
-- 压缩页、内联 XML 页、多页文件的检查和归一化
-- PNG 导出
-- AWS 图标检索
-- 官方样例选型
+[快速开始](#快速开始) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
-## 目录结构
+## 快速开始
+
+将仓库完整放入助手的技能目录，保留 [SKILL.md](SKILL.md)、`references/` 和 `scripts/` 的相对位置。也可以直接用 [diagrams.net](https://app.diagrams.net/) 打开下载的源文件。
+
+例如，要解释同一套 RAG 系统的两个不同问题，可以这样提问。
+
+> 用 drawio-skill 参考图 130，画关键词检索和向量检索的交集。两路分别召回 60 和 45 篇，重复 15 篇。标出各自独有的数量和去重总数，交付 .drawio 和 PNG。
+
+> 再参考图 147，对齐召回、重排、生成三个阶段的预期和实际结果。正确文档已召回，但重排后被移除。突出第一次偏差，沿用上一张图的配色。
+
+## 专题图库
+
+[算法与交互](#算法与交互) · [结构与状态](#结构与状态) · [性能与数据](#性能与数据) · [工程系统](#工程系统) · [实验与智能系统](#实验与智能系统)
+
+点击分组总览可放大。下方链接与图中位置一一对应，点击题名查看原图，点击「源文件」获取可编辑版本。示例数据用于说明画法。
+
+### 算法与交互
+
+**98–109 · 12 张**　从一次查询、一次交换或一条消息出发，追踪计算过程。
+
+[![算法与交互专题图 98 至 109](references/overview-98.png)](references/overview-98.png)
+
+| [98 生活类比](references/plates/098.png) · [源文件](references/plates/098.drawio) | [99 二分查找](references/plates/099.png) · [源文件](references/plates/099.drawio) | [100 代码与内存](references/plates/100.png) · [源文件](references/plates/100.drawio) |
+|---|---|---|
+| [101 C4 渐进放大](references/plates/101.png) · [源文件](references/plates/101.drawio) | [102 TCP 重传](references/plates/102.png) · [源文件](references/plates/102.drawio) | [103 Git 合并](references/plates/103.png) · [源文件](references/plates/103.drawio) |
+| [104 排序行为](references/plates/104.png) · [源文件](references/plates/104.drawio) | [105 Attention 计算](references/plates/105.png) · [源文件](references/plates/105.drawio) | [106 技术选型](references/plates/106.png) · [源文件](references/plates/106.drawio) |
+| [107 DNS 路径](references/plates/107.png) · [源文件](references/plates/107.drawio) | [108 逻辑时钟](references/plates/108.png) · [源文件](references/plates/108.drawio) | [109 关联强度](references/plates/109.png) · [源文件](references/plates/109.drawio) |
+
+[返回分类](#专题图库)
+
+### 结构与状态
+
+**110–121 · 12 张**　用剖面、状态转换和局部展开解释系统内部发生的变化。
+
+[![结构与状态专题图 110 至 121](references/overview-110.png)](references/overview-110.png)
+
+| [110 生命周期](references/plates/110.png) · [源文件](references/plates/110.drawio) | [111 代入推演](references/plates/111.png) · [源文件](references/plates/111.drawio) | [112 逻辑与物理](references/plates/112.png) · [源文件](references/plates/112.drawio) |
+|---|---|---|
+| [113 输入与输出](references/plates/113.png) · [源文件](references/plates/113.drawio) | [114 剖面](references/plates/114.png) · [源文件](references/plates/114.drawio) | [115 系统全景](references/plates/115.png) · [源文件](references/plates/115.drawio) |
+| [116 封装](references/plates/116.png) · [源文件](references/plates/116.drawio) | [117 有限状态机](references/plates/117.png) · [源文件](references/plates/117.drawio) | [118 对话](references/plates/118.png) · [源文件](references/plates/118.drawio) |
+| [119 环形空间](references/plates/119.png) · [源文件](references/plates/119.drawio) | [120 局部影响](references/plates/120.png) · [源文件](references/plates/120.drawio) | [121 感受野](references/plates/121.png) · [源文件](references/plates/121.drawio) |
+
+[返回分类](#专题图库)
+
+### 性能与数据
+
+**122–130 · 9 张**　比较分布、容量、边界和权衡，先看单位、图例与样本口径。
+
+[![性能与数据专题图 122 至 130](references/overview-122.png)](references/overview-122.png)
+
+| [122 性能边界](references/plates/122.png) · [源文件](references/plates/122.drawio) | [123 热力图](references/plates/123.png) · [源文件](references/plates/123.drawio) | [124 差异火焰图](references/plates/124.png) · [源文件](references/plates/124.drawio) |
+|---|---|---|
+| [125 矩形树图](references/plates/125.png) · [源文件](references/plates/125.drawio) | [126 嵌入投影](references/plates/126.png) · [源文件](references/plates/126.drawio) | [127 权衡](references/plates/127.png) · [源文件](references/plates/127.drawio) |
+| [128 条件矩阵](references/plates/128.png) · [源文件](references/plates/128.drawio) | [129 缺失与恢复](references/plates/129.png) · [源文件](references/plates/129.drawio) | [130 集合关系](references/plates/130.png) · [源文件](references/plates/130.drawio) |
+
+[返回分类](#专题图库)
+
+### 工程系统
+
+**131–139 · 9 张**　沿着数据流、控制指令和确认路径读懂组件分工。
+
+[![工程系统专题图 131 至 139](references/overview-131.png)](references/overview-131.png)
+
+| [131 Redis 架构](references/plates/131.png) · [源文件](references/plates/131.drawio) | [132 节点迁移](references/plates/132.png) · [源文件](references/plates/132.drawio) | [133 使用现状](references/plates/133.png) · [源文件](references/plates/133.drawio) |
+|---|---|---|
+| [134 流批一体](references/plates/134.png) · [源文件](references/plates/134.drawio) | [135 数据状态](references/plates/135.png) · [源文件](references/plates/135.drawio) | [136 定时调度](references/plates/136.png) · [源文件](references/plates/136.drawio) |
+| [137 写入链路](references/plates/137.png) · [源文件](references/plates/137.drawio) | [138 AI 评审](references/plates/138.png) · [源文件](references/plates/138.drawio) | [139 方案演进](references/plates/139.png) · [源文件](references/plates/139.drawio) |
+
+[返回分类](#专题图库)
+
+### 实验与智能系统
+
+**140–148 · 9 张**　对照实验结果，追踪模型的输入、反馈和错误来源。
+
+[![实验与智能系统专题图 140 至 148](references/overview-140.png)](references/overview-140.png)
+
+| [140 实验验证](references/plates/140.png) · [源文件](references/plates/140.drawio) | [141 循环到图探索](references/plates/141.png) · [源文件](references/plates/141.drawio) | [142 Agent 记忆](references/plates/142.png) · [源文件](references/plates/142.drawio) |
+|---|---|---|
+| [143 动态 Mask](references/plates/143.png) · [源文件](references/plates/143.drawio) | [144 混合注意力](references/plates/144.png) · [源文件](references/plates/144.drawio) | [145 自我纠错](references/plates/145.png) · [源文件](references/plates/145.drawio) |
+| [146 模拟环境](references/plates/146.png) · [源文件](references/plates/146.drawio) | [147 RAG 错例](references/plates/147.png) · [源文件](references/plates/147.drawio) | [148 RAG 归因](references/plates/148.png) · [源文件](references/plates/148.drawio) |
+
+[返回分类](#专题图库)
+
+## 基础图库
+
+[14 套基础图及源文件](references/gallery.md) 覆盖地址映射、缓存淘汰、并发时序、索引扫描、报文拆解等常用构图。
+
+<details>
+<summary>展开基础图库总览</summary>
+
+![14 套基础图](references/atlas.png)
+
+</details>
+
+## 命令行工具
+
+在仓库根目录运行以下命令。文件检查需要 Python 3，PNG 导出另需 Bash 和 draw.io 桌面版。各平台路径与环境变量见[环境配置](references/platform-environments.md)。
+
+```bash
+# 查看页结构与指定页的 XML
+python scripts/drawio_tools.py summary references/plates/147.drawio
+python scripts/drawio_tools.py dump references/plates/147.drawio --page 0
+
+# 将压缩页展开到新文件，保留原文件
+python scripts/drawio_tools.py normalize input.drawio --output editable.drawio
+
+# 检查节点重叠、连线交叉和穿过节点的路径
+python scripts/drawio_tools.py lint editable.drawio
+
+# 导出 PNG
+bash scripts/convert-drawio-to-png.sh editable.drawio
+
+# 搜索 AWS 图标
+python scripts/find_aws_icon.py ecs
+```
+
+图表中的独立刻度线、引线和实色背景可能触发警告。请结合实际渲染检查文字、箭头和对比度，详见[出图检查清单](references/review-checklist.md)。
+
+<details>
+<summary>仓库目录</summary>
 
 ```text
 drawio-skill/
@@ -17,6 +132,12 @@ drawio-skill/
 ├── evals/
 │   └── evals.json
 ├── references/
+│   ├── atlas.png
+│   ├── patterns.md
+│   ├── plates/
+│   ├── overview-*.png
+│   ├── gallery.md
+│   ├── gallery/
 │   ├── aws-icons.md
 │   ├── connector-routing.md
 │   ├── file-format.md
@@ -32,63 +153,4 @@ drawio-skill/
     └── find_aws_icon.py
 ```
 
-## 常用命令
-
-检查 `.drawio`：
-
-```bash
-python scripts/drawio_tools.py summary path/to/file.drawio
-```
-
-导出某一页的 XML：
-
-```bash
-python scripts/drawio_tools.py dump path/to/file.drawio --page 0
-```
-
-把压缩页归一化为内联 XML：
-
-```bash
-python scripts/drawio_tools.py normalize path/to/file.drawio --in-place
-```
-
-做质量检查：
-
-```bash
-python scripts/drawio_tools.py lint path/to/file.drawio
-python scripts/drawio_tools.py lint path/to/file.drawio --page 0 --fail-on warn
-```
-
-导出 PNG：
-
-```bash
-bash scripts/convert-drawio-to-png.sh path/to/file.drawio
-bash scripts/convert-drawio-to-png.sh
-```
-
-说明：
-
-- 脚本会自动区分 `macOS` / `Windows` / `Linux`
-- macOS 下优先走 `/Applications/draw.io.app/Contents/MacOS/draw.io`
-- Windows 下优先找 Git Bash / MSYS2 可访问的 `draw.io.exe`
-- Linux 下优先找 PATH 中的 `drawio` 或常见安装路径
-- 默认先尝试 `--scale 3 --border 20`，失败后回退到默认比例
-- 可用环境变量覆盖：`DRAWIO_PLATFORM`、`DRAWIO_BIN`、`DRAWIO_EXPORT_SCALE`、`DRAWIO_EXPORT_BORDER`、`DRAWIO_EXPORT_SLEEP_SECONDS`
-
-环境规则见 [platform-environments.md](/Users/moka/projects/work/project/moka-api-custom/hengli/moka-api-custom/drawio-skill/drawio-skill/references/platform-environments.md)。
-
-## 当前 skill 的增强重点
-
-- 对压缩页、多页、内联 XML 页做统一处理
-- 对连线交叉、穿节点、节点重叠做 `lint`
-- 对透明背景、默认字体、边标签 offset 做审美 `warn`
-- 对视觉系统和去同质化提供明确约束
-- 把“先规划通道再布线”写成默认流程
-- 吸收旧 `draw-io` skill 里更好的成品感规则，如透明背景、显式字体、字号、容器边距和边标签偏移
-
-搜索 AWS 图标：
-
-```bash
-python scripts/find_aws_icon.py ecs
-python scripts/find_aws_icon.py route53
-```
+</details>
