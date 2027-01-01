@@ -2,11 +2,31 @@
 
 用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **78 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [5 张 synchronized 流程图](#synchronized-锁升级机制) · [YouTube 架构示例](#youtube) · [美团外卖两版对比](#美团外卖整体技术架构) · [7 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[安装](#安装) · [快速开始](#快速开始) · [5 张 synchronized 流程图](#synchronized-锁升级机制) · [YouTube 架构示例](#youtube) · [美团外卖两版对比](#美团外卖整体技术架构) · [7 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+
+## 安装
+
+安装好 Node.js 和 Git 后，在项目目录中使用 [Skills CLI](https://github.com/vercel-labs/skills) 从 GitHub 安装：
+
+```bash
+npx skills add linyshdhhcb/drawio-skill
+```
+
+按提示选择助手和安装范围。也可以直接指定目标，以下命令任选一条。
+
+```bash
+# Codex，当前项目
+npx skills add linyshdhhcb/drawio-skill -a codex -y
+
+# Claude Code，当前项目
+npx skills add linyshdhhcb/drawio-skill -a claude-code -y
+```
+
+希望所有项目共用时，在对应命令末尾加 `-g`。安装后新建会话，点名使用 `drawio-skill`。图库检索和结构检查需要 Python 3，导出 PNG 还需 draw.io 桌面版，详见[环境配置](references/platform-environments.md)。
 
 ## 快速开始
 
-将仓库完整放入助手的技能目录，保留 [SKILL.md](SKILL.md)、`references/` 和 `scripts/` 的相对位置。也可以直接用 [diagrams.net](https://app.diagrams.net/) 打开下载的源文件。
+也可以直接用 [diagrams.net](https://app.diagrams.net/) 打开图库中的源文件。
 
 例如，要解释同一套 RAG 系统的两个不同问题，可以这样提问。
 
