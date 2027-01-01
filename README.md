@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **72 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **73 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [美团外卖架构示例](#美团外卖整体技术架构) · [6 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [美团外卖两版对比](#美团外卖整体技术架构) · [7 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -22,7 +22,7 @@
 
 ## 复杂架构图
 
-下面六张图展示视频生命周期、外卖交易与调度、履约协作、并行任务、业务分层和部署边界。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+下面七张图展示视频生命周期、外卖交易与调度、履约协作、并行任务、业务分层和部署边界。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
 
 ### YouTube
 
@@ -36,11 +36,15 @@
 
 ### 美团外卖整体技术架构
 
-**骑手已有订单 B，新订单 A17 怎么加入配送路线？** 从左侧用户端出发，沿搜索、下单和支付路径找到交易核心。再看右侧的即时调度区，比较插单前后的取送顺序。黄色的「取 A17」和「送 A17」是新增站点。
+两版保留了相同的 43 条连线。先看缩略图，比较交易核心和即时调度是否容易定位。再点击图片放大，沿订单 A17 追踪骑手 K52 如何在原有订单 B 的路线中插入两个新站点。
 
-[![美团外卖整体技术架构第三版，展示门店供给、订单支付、骑手调度与履约事件](references/architecture/waimai-v3.png)](references/architecture/waimai-v3.png)
+| 第三版 · 业务拓扑 | 第四版 · 视觉分层 |
+|:---:|:---:|
+| [![第三版美团外卖架构图，按业务依赖排列服务](references/architecture/waimai-v3.png)](references/architecture/waimai-v3.png) | [![第四版美团外卖架构图，突出交易和调度边界](references/architecture/waimai-depth.png)](references/architecture/waimai-depth.png) |
+| 细框区分模块，黄色标出新增取送点 | 区域底色区分职责，粗框和标题带突出核心系统 |
+| [高清 PNG · 4294 × 2938](references/architecture/waimai-v3.png) · [第三版源文件](references/architecture/waimai-v3.drawio) | [高清 PNG · 4334 × 2938](references/architecture/waimai-depth.png) · [第四版源文件](references/architecture/waimai-depth.drawio) |
 
-[高清 PNG · 4294 × 2938](references/architecture/waimai-v3.png) · [可编辑源文件](references/architecture/waimai-v3.drawio) · [查看取餐交接细节](#外卖履约与派单)
+[查看视觉层次检查方法](references/presentation-polish.md#视觉层次) · [查看取餐交接细节](#外卖履约与派单)
 
 本图参考美团技术团队的[订单中心演进](https://tech.meituan.com/2016/09/09/mt-waimai-order-evolution.html)、[向量检索](https://tech.meituan.com/2024/04/11/GPU-Vector-Retrieval-System-Practice.html)、[配送预估](https://tech.meituan.com/2018/12/13/machine-learning-in-distribution-practice.html)与[订单分配研究](https://tech.meituan.com/2024/07/26/KDD-2024.html)。服务边界、订单编号和插单路线为教学示意，非官方现网拓扑。
 

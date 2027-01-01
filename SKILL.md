@@ -181,7 +181,7 @@ DRAWIO_PLATFORM=windows DRAWIO_BIN="/c/Program Files/draw.io/draw.io.exe" bash s
 
 不要默认每次都画成“浅色圆角矩形 + 细灰线 + 蓝色标题”的同一张 AI 图。
 
-结构和路由确定后再检查视觉编码。保留用户指定的设计语言。可按需要选用以下风格，也可只用黑白线稿。
+结构和路由确定后执行 [层次检查](references/presentation-polish.md#视觉层次)。复杂图先区分背景区域、核心边界和内部对象，再分配线宽与明度。保留用户指定的设计语言。可按需要选用以下风格，也可只用黑白线稿。
 
 - Blueprint
 - Operations Board

@@ -4,6 +4,7 @@
 
 | 图中最重要的问题 | 参考图与可编辑源文件 | 空间安排 |
 |---|---|---|
+| 如何让交易与调度从整体架构中凸显？ | [同图分层版](architecture/waimai-depth.png) · [源文件](architecture/waimai-depth.drawio) | 对照下方原图，保留拓扑，比较标题带、线宽、区域底色与内部剖面。 |
 | 新订单如何加入已有配送路线？ | [美团外卖整体架构](architecture/waimai-v3.png) · [源文件](architecture/waimai-v3.drawio) | 沿订单主线布置搜索、交易和配送。把门店供给和出餐预估分别接到使用方，只在调度区展开插单前后的取送顺序。 |
 | 谁在等待取餐？ | [外卖履约](architecture/dispatch.png) · [源文件](architecture/dispatch.drawio) | 两条时间轨道共用刻度，只展开派单决策。 |
 | 同一视频的媒体数据和播放控制在哪里汇合？ | [YouTube](architecture/youtube.png) · [源文件](architecture/youtube.drawio) | 两条路径在播放器汇合。用同一视频 ID 关联目录与分片，反馈走外侧，直播和版权匹配单独展开。 |
