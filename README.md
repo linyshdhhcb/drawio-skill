@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **73 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **78 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [美团外卖两版对比](#美团外卖整体技术架构) · [7 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [5 张 synchronized 流程图](#synchronized-锁升级机制) · [YouTube 架构示例](#youtube) · [美团外卖两版对比](#美团外卖整体技术架构) · [7 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -13,6 +13,51 @@
 > 用 drawio-skill 参考图 130，画关键词检索和向量检索的交集。两路分别召回 60 和 45 篇，重复 15 篇。标出各自独有的数量和去重总数，交付 .drawio 和 PNG。
 
 > 再参考图 147，对齐召回、重排、生成三个阶段的预期和实际结果。正确文档已召回，但重排后被移除。突出第一次偏差，沿用上一张图的配色。
+
+## 根据意图选择参考图
+
+同样是锁升级，画流程图优先看判断分支，画状态图看状态转换，画时序图看线程交互。[选图与复核指南](references/routing.md) 说明如何查看 PNG、核对 XML 和检查观察记录。脚本在本地运行，按关键词推荐候选，视觉判断由执行者完成。
+
+```bash
+python -X utf8 scripts/reference_router.py "synchronized 锁升级流程图"
+python -X utf8 scripts/reference_router.py --check
+```
+
+## synchronized 锁升级机制
+
+以 **OpenJDK 8u402-b06 的 HotSpot x86-64 模板解释器**为例。先从第 1 张沿加锁路径阅读，再按需展开偏向撤销、监视器竞争和退出。第 5 张用一次可能的线程交错解释膨胀与获得锁的区别。该时序由源码推演，未采集运行时日志。
+
+[逐图源码与行号](references/jvm/sources.md) · [参考图匹配规则](references/routing.md#jvm)
+
+### 1. 加锁主流程
+
+[![加锁主流程](references/jvm/sync8-01.png)](references/jvm/sync8-01.png)
+
+[高清 PNG](references/jvm/sync8-01.png) · [可编辑源文件](references/jvm/sync8-01.drawio) · `sync8-01`
+
+### 2. 偏向检查、撤销与批量重偏向
+
+[![偏向检查、撤销与批量重偏向](references/jvm/sync8-02.png)](references/jvm/sync8-02.png)
+
+[高清 PNG](references/jvm/sync8-02.png) · [可编辑源文件](references/jvm/sync8-02.drawio) · `sync8-02`
+
+### 3. 锁膨胀与监视器竞争
+
+[![锁膨胀与监视器竞争](references/jvm/sync8-03.png)](references/jvm/sync8-03.png)
+
+[高清 PNG](references/jvm/sync8-03.png) · [可编辑源文件](references/jvm/sync8-03.drawio) · `sync8-03`
+
+### 4. 解锁、等待通知与监视器回收
+
+[![解锁、等待通知与监视器回收](references/jvm/sync8-04.png)](references/jvm/sync8-04.png)
+
+[高清 PNG](references/jvm/sync8-04.png) · [可编辑源文件](references/jvm/sync8-04.drawio) · `sync8-04`
+
+### 5. T2 发起膨胀时，T1 为什么仍持锁？
+
+[![T2 发起膨胀时，T1 为什么仍持锁？](references/jvm/sync8-05.png)](references/jvm/sync8-05.png)
+
+[高清 PNG](references/jvm/sync8-05.png) · [可编辑源文件](references/jvm/sync8-05.drawio) · `sync8-05`
 
 ## 技术制图方法
 
@@ -197,10 +242,14 @@ drawio-skill/
 ├── README.md
 ├── evals/
 │   ├── evals.json
-│   └── test_order_rank.py
+│   ├── test_order_rank.py
+│   └── test_reference_router.py
 ├── references/
 │   ├── architecture.md
 │   ├── architecture/
+│   ├── routing.md
+│   ├── routes.json
+│   ├── jvm/
 │   ├── technical-drawing.md
 │   ├── outbox.drawio
 │   ├── outbox.png
@@ -223,7 +272,8 @@ drawio-skill/
     ├── convert-drawio-to-png.sh
     ├── drawio_tools.py
     ├── find_aws_icon.py
-    └── order_rank.py
+    ├── order_rank.py
+    └── reference_router.py
 ```
 
 </details>
