@@ -1,8 +1,8 @@
 # Draw.io Skill
 
-用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **71 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
+用自然语言创建、修改和检查 draw.io 技术插图。图库收录 **72 套示例**，每套都配有 **PNG 预览**和**可编辑的 .drawio 源文件**，可单独下载，也可让支持 Skill 的助手参考构图。
 
-[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [5 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
+[快速开始](#快速开始) · [YouTube 架构示例](#youtube) · [美团外卖架构示例](#美团外卖整体技术架构) · [6 套复杂架构图](#复杂架构图) · [51 套专题图](#专题图库) · [14 套基础图](references/gallery.md) · [选图指南](references/patterns.md) · [命令行工具](#命令行工具)
 
 ## 快速开始
 
@@ -22,7 +22,7 @@
 
 ## 复杂架构图
 
-下面五张图展示视频生命周期、履约协作、并行任务、业务分层和部署边界。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
+下面六张图展示视频生命周期、外卖交易与调度、履约协作、并行任务、业务分层和部署边界。点击图片查看原图，或打开 [布局与图标指南](references/architecture.md) 了解如何选择画布比例、分组和走线。
 
 ### YouTube
 
@@ -33,6 +33,16 @@
 [高清 PNG · 3476 × 3396](references/architecture/youtube.png) · [可编辑源文件](references/architecture/youtube.drawio)
 
 这张教学图综合了 [YouTube 转码基础设施](https://blog.youtube/inside-youtube/new-era-video-infrastructure/)、[Google 边缘缓存](https://peering.google.com/static/js/site/modules/pages/infrastructure.html)、[推荐系统论文](https://research.google/pubs/deep-neural-networks-for-youtube-recommendations/)、[直播接入](https://developers.google.com/youtube/data/live/guides/ingestion-protocol-comparison)与 [Content ID](https://support.google.com/youtube/answer/2797370) 的公开资料。图中服务边界、字段和连接关系为示意，未经 YouTube 官方确认。
+
+### 美团外卖整体技术架构
+
+**骑手已有订单 B，新订单 A17 怎么加入配送路线？** 从左侧用户端出发，沿搜索、下单和支付路径找到交易核心。再看右侧的即时调度区，比较插单前后的取送顺序。黄色的「取 A17」和「送 A17」是新增站点。
+
+[![美团外卖整体技术架构第三版，展示门店供给、订单支付、骑手调度与履约事件](references/architecture/waimai-v3.png)](references/architecture/waimai-v3.png)
+
+[高清 PNG · 4294 × 2938](references/architecture/waimai-v3.png) · [可编辑源文件](references/architecture/waimai-v3.drawio) · [查看取餐交接细节](#外卖履约与派单)
+
+本图参考美团技术团队的[订单中心演进](https://tech.meituan.com/2016/09/09/mt-waimai-order-evolution.html)、[向量检索](https://tech.meituan.com/2024/04/11/GPU-Vector-Retrieval-System-Practice.html)、[配送预估](https://tech.meituan.com/2018/12/13/machine-learning-in-distribution-practice.html)与[订单分配研究](https://tech.meituan.com/2024/07/26/KDD-2024.html)。服务边界、订单编号和插单路线为教学示意，非官方现网拓扑。
 
 ### 外卖履约与派单
 
